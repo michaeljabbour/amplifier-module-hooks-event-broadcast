@@ -6,9 +6,7 @@ requires-python = ">=3.11"
 authors = [
     { name = "MJ" },
 ]
-dependencies = [
-    "amplifier-core",
-]
+dependencies = []
 
 [project.entry-points."amplifier.modules"]
 hooks-event-broadcast = "amplifier_module_hooks_event_broadcast:mount"
@@ -28,9 +26,8 @@ allow-direct-references = true
 
 [dependency-groups]
 dev = [
+    "amplifier-core @ git+https://github.com/microsoft/amplifier-core@main",
     "pytest>=8.0",
     "pytest-asyncio>=0.23",
 ]
 
-[tool.uv.sources]
-amplifier-core = { git = "https://github.com/microsoft/amplifier-core", branch = "main" }
